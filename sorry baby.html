@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To my love... I'm so sorry 💔</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ffe6f0, #fff0f5, #f8e1e9);
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 680px;
+      background: white;
+      border-radius: 28px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+      padding: 50px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      border: 2px solid #ffb6c1;
+    }
+
+    .heart {
+      font-size: 80px;
+      margin-bottom: 20px;
+      animation: heartbeat 1.4s infinite;
+      display: inline-block;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50%      { transform: scale(1.15); }
+    }
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 4.2rem;
+      color: #e74c3c;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 8px rgba(231,76,60,0.3);
+    }
+
+    .subtitle {
+      font-size: 1.4rem;
+      color: #555;
+      margin-bottom: 35px;
+      font-weight: 300;
+    }
+
+    .letter {
+      font-family: 'Caveat', cursive;
+      font-size: 1.9rem;
+      line-height: 1.6;
+      color: #2c3e50;
+      margin: 40px 0;
+      background: #fff9fb;
+      padding: 35px;
+      border-left: 6px solid #ff9aa2;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    }
+
+    .sign {
+      margin-top: 50px;
+      font-family: 'Caveat', cursive;
+      font-size: 2.6rem;
+      color: #e74c3c;
+    }
+
+    .small {
+      font-size: 1.1rem;
+      color: #777;
+      margin-top: 60px;
+    }
+
+    .floating-heart {
+      position: absolute;
+      font-size: 2rem;
+      color: #ff6b81;
+      opacity: 0.6;
+      pointer-events: none;
+      animation: float 12s infinite linear;
+    }
+
+    @keyframes float {
+      0%   { transform: translateY(100vh) rotate(0deg); }
+      100% { transform: translateY(-20vh) rotate(720deg); }
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 3.4rem; }
+      .letter { font-size: 1.7rem; padding: 25px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="heart">💔</div>
+    <h1>I'm So Sorry, [Baby]...</h1>
+    
+    <div class="subtitle">I messed up and my heart hurts more than you know</div>
+
+    <div class="letter">
+      My sweetest girl,<br><br>
+
+      I can't even find the right words to tell you how sorry I am.<br>
+      I was stupid / selfish / thoughtless... and I hurt the one person who means the absolute world to me.<br><br>
+
+      You didn't deserve any of it. Not one second of sadness.<br>
+      Every time I close my eyes I see your face when you were upset and it kills me.<br><br>
+
+      I'm truly, deeply sorry.<br>
+      I promise I'm going to do better — not just words, but actions.<br>
+      I want to earn your trust back, make you smile again, and remind you every day why you chose me.<br><br>
+
+      You're my everything. My safe place. My favorite person.<br>
+      Please give me the chance to show you I'm worth it.<br><br>
+
+      I love you more than yesterday,<br>
+      and I'll love you even more tomorrow — if you'll let me.
+    </div>
+
+    <div class="sign">Forever yours (if you'll have me),<br>[Your Name / The idiot who loves you] ♡</div>
+
+    <div class="small">Made with shaky hands and a very sorry heart •</div>
+  </div>
+
+  <!-- Floating hearts animation -->
+  <script>
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('floating-heart');
+      heart.innerText = ['❤️','💗','💖','💕','💞'][Math.floor(Math.random()*5)];
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (Math.random() * 8 + 8) + 's';
+      heart.style.fontSize = (Math.random() * 1.5 + 1.2) + 'rem';
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 15000);
+    }
+
+    setInterval(createHeart, 800);
+  </script>
+
+</body>
+</html>
